@@ -1,0 +1,14 @@
+Welcome to the back-to-static-creative-coding-PGT wiki!
+## Roulette Concept
+
+![WhatsApp Image 2023-12-06 at 14 09 47](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/66be4c32-a822-4760-bf46-395dbb7029dc)
+
+## Inspo
+
+![WhatsApp Image 2023-12-06 at 14 09 46 (1)](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/2401a012-a8ea-4bbe-be03-05e92d5e9344)
+![WhatsApp Image 2023-12-06 at 14 09 46](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/1fd1eabf-6f35-4f77-81b9-a51d1d38f1cf)
+![WhatsApp Image 2023-12-06 at 14 09 45 (1)](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/0be278ae-4fc2-423a-a6d9-be57785388ed)
+![WhatsApp Image 2023-12-06 at 14 09 45](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/8bd4db9c-36ad-4d6c-9acc-f5f9b98d53f3)
+![WhatsApp Image 2023-12-06 at 14 09 44 (1)](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/509b5f8d-c42b-49a2-bf94-a7ccf93106f5)
+![WhatsApp Image 2023-12-06 at 14 09 44](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/79b67f53-92f2-4800-8d2c-0ae712ddcdee)
+
