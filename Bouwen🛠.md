@@ -2,6 +2,9 @@
 
 ## SSG
 
+Het voordeel hiervan zou voor ons zijn dat de pagina makkelijk (en goedkoop) gehost kan worden. Aangezien de pagina's vooraf worden gegenereerd en als statische bestanden worden opgeslagen, is de laadtijd over het algemeen snel.
+
+Het nadeel hiervan voor dit project is wanneer nieuwe content wordt toegevoegd, moet de site opnieuw worden gegenereerd voordat de wijzigingen zichtbaar zijn. Dit is voor een gebruiker die een werkvorm wilt uploaden niet handig. Omdat dit specifiek om de creative spike en er geen werkvormen geupload hoeven te worden leek het mij toch leuk om toch SSG uit te proberen. 
 
 
 ## CSS variabele
