@@ -11,4 +11,10 @@ Het nadeel hiervan voor dit project is wanneer nieuwe content wordt toegevoegd, 
 
 ## CSS variabele
 
+Ik heb bovenaan mijn styles css variabele toegevoegd, zodat ik minimaal de kleuren hoef te herhalen. Dit zorgt ervoor dat ik de kleuren makkelijk kan aanpassen. 
+
+## DRY (dont't repeat yourself)
+
+Ik heb de code zo semantisch nodig proberen te maken door de juiste tags bij de elementen te gebruiken. Daarnaast heb ik alleen een div gebruikt voor de stage bars en verder niet in de rest van de code.
+
 ## Combinatie
