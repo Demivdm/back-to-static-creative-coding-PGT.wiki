@@ -20,3 +20,7 @@ Ik heb de code zo semantisch nodig proberen te maken door de juiste tags bij de 
 ## Combinatie
 
 Ik heb de bovenstaande principes en conventies gecombineerd doordat ik een goed evenwicht heb gevonden tussen de voordelen van SSG, het gebruik van CSS-variabelen en het streven naar droge code. Hierdoor is mijn code gemakkelijk te onderhouden, is er sprake van goede leesbaarheid en de pagina kan efficient gestijlt worden.
+
+### Bronnen
+
+https://kit.svelte.dev/docs/adapter-static
