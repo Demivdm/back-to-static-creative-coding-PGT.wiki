@@ -47,7 +47,7 @@ const config = {
 Vervolgens kreeg ik deze error
 ![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/b029dc20-71c0-42fe-9fe6-f84498360641)
 
-Toen heb ik naar projecten van andere gekeken om te zien hoe zij de adapter hadden toegevoegd aan Svelte.
+Toen heb ik naar projecten van andere gekeken om te zien hoe zij de adapter hadden toegevoegd aan Svelte. Hierdoor kwam ik erachter dat ik het path gedeelte uit de tutorial niet perse nodig had.
 
 ```
 import adapter from "@sveltejs/adapter-auto";
