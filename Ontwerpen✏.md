@@ -18,10 +18,11 @@ Welcome to the back-to-static-creative-coding-PGT wiki!
 
 # Schetsen
 
-Ik ben begonnen met een aantal verschillende versies op papier. Dit heb ik gedaan om te kijken of ik verschillende ideeen kon creeeren waar ik dan vervolgens de beste van kon kiezen.
+Ik ben begonnen met een aantal verschillende versies op papier. Dit heb ik gedaan om te kijken of ik verschillende ideeen kon creeeren waar ik dan vervolgens de beste van kon kiezen. 
 
 ![WhatsApp Image 2023-12-07 at 09 22 56 (2)](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/87864983-0479-4215-b389-90f35a7b3350)
 
+Ik wilde eerst het idee met de gordijnen kiezen en de gordijnen laten animeren. Maar omdat ik vrij weinig tijd had deze week en de gordijnen wilde animeren via het cicada principe, heb ik toch voor een simpeler idee gekozen. Met als animatie dat de lichten aan en uit gaan.
 
 Daarna heb ik bijpassende lettertypes uitgezocht.
 
