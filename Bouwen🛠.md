@@ -1,5 +1,7 @@
 # Bouwen
 
+Voor het bouwen ben ik begonnen met het installeren van Svelte en het impementeren van de statische adapter.
+
 ## SSG
 
 Het voordeel hiervan zou voor ons zijn dat de pagina makkelijk (en goedkoop) gehost kan worden. Aangezien de pagina's vooraf worden gegenereerd en als statische bestanden worden opgeslagen, is de laadtijd over het algemeen snel.
