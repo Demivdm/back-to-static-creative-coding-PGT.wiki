@@ -30,5 +30,13 @@ Daarna heb ik bijpassende lettertypes uitgezocht.
 ![WhatsApp Image 2023-12-07 at 09 45 47 (1)](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/2f6267e3-2bc7-43ba-a00e-330290b9d519)
 
 
-Tot slot heb ik het design in Figma gemaakt.
+Vervolgens heb ik het design in Figma gemaakt.
+
+![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/5982c1b6-0493-40ad-967c-06ca9f7fae90)
+
+Tot slot heb ik een html breakdown gemaakt van de Figma schets
+
+![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/bb19003e-63be-4140-924c-0e24bb4361b8)
+
+
 
