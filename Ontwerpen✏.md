@@ -16,5 +16,19 @@ Welcome to the back-to-static-creative-coding-PGT wiki!
 ![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/7c2c9cf8-373a-41a8-b9c1-43f8698a12ab)
 
 
+# Schetsen
 
+Ik ben begonnen met een aantal verschillende versies op papier. Dit heb ik gedaan om te kijken of ik verschillende ideeen kon creeeren waar ik dan vervolgens de beste van kon kiezen.
+
+![WhatsApp Image 2023-12-07 at 09 22 56 (2)](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/87864983-0479-4215-b389-90f35a7b3350)
+
+
+Daarna heb ik bijpassende lettertypes uitgezocht.
+
+![WhatsApp Image 2023-12-07 at 09 45 54 (1)](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/0da11186-9b57-4965-ac60-7137a21a0be7)
+
+![WhatsApp Image 2023-12-07 at 09 45 47 (1)](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/2f6267e3-2bc7-43ba-a00e-330290b9d519)
+
+
+Tot slot heb ik het design in Figma gemaakt.
 
