@@ -21,6 +21,48 @@ Ik heb de code zo semantisch nodig proberen te maken door de juiste tags bij de 
 
 Ik heb de bovenstaande principes en conventies gecombineerd doordat ik een goed evenwicht heb gevonden tussen de voordelen van SSG, het gebruik van CSS-variabelen en het streven naar droge code. Hierdoor is mijn code gemakkelijk te onderhouden, is er sprake van goede leesbaarheid en de pagina kan efficient gestijlt worden.
 
+## Errors
+
+Dit is de manier waarop ik in de eerste instantie de adapter had geimplementeerd.
+
+```
+import adapter from "@sveltejs/adapter-static";
+
+/** @type {import('@sveltejs/kit').Config} */
+const config = {
+  kit: {
+    adapter: adapter({
+      fallback: "404.html",
+    }),
+    paths: {
+      base: process.argv.includes("dev") ? "" : process.env.BASE_PATH,
+    },
+  },
+};
+
+```
+Vervolgens kreeg ik deze error
+![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/b029dc20-71c0-42fe-9fe6-f84498360641)
+
+Toen heb ik naar projecten van andere gekeken om te zien hoe zij de adapter hadden toegevoegd aan Svelte.
+
+```
+import adapter from "@sveltejs/adapter-auto";
+
+/** @type {import('@sveltejs/kit').Config} */
+const config = {
+  kit: {
+    // adapter-auto only supports some environments, see https://kit.svelte.dev/docs/adapter-auto for a list.
+    // If your environment is not supported or you settled on a specific environment, switch out the adapter.
+    // See https://kit.svelte.dev/docs/adapters for more information about adapters.
+    adapter: adapter(),
+  },
+};
+
+export default config;
+
+```
+
 ### Bronnen
 
 https://kit.svelte.dev/docs/adapter-static
