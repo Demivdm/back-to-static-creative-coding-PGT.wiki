@@ -33,11 +33,13 @@
    $ declareert een reactief element, een reacief element is een element dat automatisch update wanneer de variabele veranderen. Wanneer de scrollpositie veranderd worden de styles automatisch aangepast. Backticks om de style binnen het script te defineeren. De eerste scrollposition is voor een negatieve horizontale offset, de tweede scrollposition bepaald de verticale offset. De /2 staat erachter zodat de text shadow iets dichterbij de letters blijft.
 Wanneer je 2px veranderd in bijvoorbeeld 10px dan komt de textshadow dichter op de tekst te staan. Transform werkt op dezelfde manier
  
-```js
+```
+
  $: textStyle = `
     text-shadow: -${scrollPosition / 2}px ${scrollPosition / 2}px 0 #000000;
     transform: perspective(500px) rotateX(${scrollPosition / 5}deg);
   `;
+
 ```
 
   // variable om te toggelen wordt aangemaakt
