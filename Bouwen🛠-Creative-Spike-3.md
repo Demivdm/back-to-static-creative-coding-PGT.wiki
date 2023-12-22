@@ -49,6 +49,8 @@ Ik heb de kleuren door een contrast checker heen gegooid om te kijken of de kleu
 
 ![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/7f2c8dca-cacc-44bb-ba29-c0f2e6494e0a)
 
+(Ik heb twee verschillende contrast checkers gebruikt omdat de pagina eruit lag toen ik de rest van de kleuren wilde testen)
+
 
 
 ## Bronnen:
