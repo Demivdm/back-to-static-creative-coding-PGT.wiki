@@ -1,1 +1,44 @@
 # Bouwen
+
+Orginele kleuren
+
+![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/259a169c-0e06-4902-8301-8c6e3f174d5a)
+
+
+```
+:root {
+   --sky:#DEF3EF;
+    --ground:#84694B;
+    --ladder:#D1963D;
+    --clouds:#D9D9D9;
+    --grass:#569441;
+
+}
+```
+
+Aangepaste kleuren
+
+![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/6dc118a3-9e42-4e97-a0c6-1a4989bb4129)
+
+
+```
+:root {
+   --sky:lch(94.2% 7.71 184.08);
+    --ground:lch(46.56% 22.64 69.37);:root {
+   --sky:lch(94.2% 7.71 184.08);
+    --ground:lch(46.56% 22.64 69.37);
+    --ladder:lch(66.77% 56.63 72.76);
+    --clouds:lch(86.7% 0 0);
+    --grass:lch(55.71% 49.39 132.04);
+
+}
+    --ladder:lch(66.77% 56.63 72.76);
+    --clouds:lch(86.7% 0 0);
+    --grass:lch(55.71% 49.39 132.04);
+
+}
+```
+
+## Bronnen:
+
+https://atmos.style/color-converter/hex-to-lch
