@@ -39,6 +39,8 @@ Aangepaste kleuren
 }
 ```
 
+Ik kan hieruit concluderen dat mijn oude laptop de kleuren niet aankan, waardoor het op dezelfde kleuren lijken. 
+
 ## Bronnen:
 
 https://atmos.style/color-converter/hex-to-lch
