@@ -41,6 +41,16 @@ Aangepaste kleuren
 
 Ik kan hieruit concluderen dat mijn oude laptop de kleuren niet aankan, waardoor het op dezelfde kleuren lijken. 
 
+## Contrast
+
+Ik heb de kleuren door een contrast checker heen gegooid om te kijken of de kleuren niet vloeken en de elementen goed te zien zijn op de gekozen achtergrond kleur.
+
+![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/09def911-80cc-40ac-8d88-a658ebc86ae0)
+
+![image](https://github.com/Demivdm/back-to-static-creative-coding-PGT/assets/112861166/7f2c8dca-cacc-44bb-ba29-c0f2e6494e0a)
+
+
+
 ## Bronnen:
 
 https://atmos.style/color-converter/hex-to-lch
