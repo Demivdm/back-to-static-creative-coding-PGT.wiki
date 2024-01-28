@@ -1,5 +1,6 @@
-#Bouwen creative spike 2
+# Bouwen creative spike 2
 
+```js
 <script>
   import { onMount } from "svelte";
 
@@ -59,3 +60,5 @@ Wanneer je 2px veranderd in bijvoorbeeld 10px dan komt de textshadow dichter op 
       Platform grote thema's
     </h1>
 <button on:click={toggleRidiculous}>Make it more ridiculous</button>
+
+```
